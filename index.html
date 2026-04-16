@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>간편장부 - 개인정보 처리방침</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #fafafa;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 28px;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+            padding-top: 24px;
+        }
+        .subtitle {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 20px;
+            color: #FF6B35;
+            margin-top: 28px;
+            margin-bottom: 12px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #444;
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+        li { margin-bottom: 6px; }
+        .highlight {
+            background: #fff3ed;
+            border-left: 4px solid #FF6B35;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+        a { color: #FF6B35; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<h1>개인정보 처리방침</h1>
+<p class="subtitle">간편장부 - 소상공인 매출관리 (EasyLedger)</p>
+
+<div class="highlight">
+    <strong>간편장부 앱은 사용자의 개인정보를 수집하지 않습니다.</strong><br>
+    모든 데이터는 사용자의 기기에만 저장되며, 외부 서버로 전송되지 않습니다.
+</div>
+
+<h2>1. 수집하는 개인정보</h2>
+<p>간편장부 앱은 어떠한 개인정보도 수집하지 않습니다. 앱에서 입력하는 모든 데이터(매출, 지출, 메모, 사업장 정보 등)는 사용자의 기기 내에서만 처리되고 저장됩니다.</p>
+
+<h2>2. 데이터 저장 방식</h2>
+<ul>
+    <li><strong>로컬 저장:</strong> 모든 거래 데이터, 예산 정보, 메모 등은 Apple SwiftData 프레임워크를 통해 기기 내에 안전하게 저장됩니다.</li>
+    <li><strong>iCloud 동기화 (선택):</strong> 사용자가 iCloud 백업 옵션을 활성화한 경우, Apple의 iCloud 서비스를 통해 기기 간 동기화가 가능합니다. 이 경우 데이터는 Apple의 개인정보 보호 정책에 따라 처리됩니다.</li>
+    <li><strong>외부 서버 미사용:</strong> 본 앱은 자체 서버를 운영하지 않으며, 사용자 데이터를 외부로 전송하지 않습니다.</li>
+</ul>
+
+<h2>3. 기기 권한 사용</h2>
+<ul>
+    <li><strong>사진 라이브러리:</strong> 영수증 사진을 거래에 첨부하기 위해 사용합니다. 선택한 사진만 앱 내에 저장되며 외부로 전송되지 않습니다.</li>
+    <li><strong>Face ID / Touch ID:</strong> 앱 잠금 기능을 위해 사용합니다. 생체인증 데이터는 Apple의 보안 영역(Secure Enclave)에서 처리되며 앱에서 접근할 수 없습니다.</li>
+    <li><strong>알림:</strong> 사용자가 설정한 시간에 매출/지출 기록 알림을 보내기 위해 사용합니다.</li>
+</ul>
+
+<h2>4. 제3자 데이터 공유</h2>
+<p>간편장부 앱은 사용자의 데이터를 어떠한 제3자에게도 제공, 공유, 판매하지 않습니다.</p>
+<ul>
+    <li>광고 SDK를 포함하지 않습니다.</li>
+    <li>분석 도구(Analytics)를 포함하지 않습니다.</li>
+    <li>외부 추적 도구를 사용하지 않습니다.</li>
+</ul>
+
+<h2>5. 데이터 백업 및 내보내기</h2>
+<p>사용자는 설정 메뉴에서 데이터를 JSON 또는 CSV 형식으로 내보낼 수 있습니다. 내보낸 파일은 사용자가 직접 관리하며, 앱에서 자동으로 외부에 전송하지 않습니다.</p>
+
+<h2>6. 데이터 삭제</h2>
+<ul>
+    <li>앱 내 설정에서 "모든 데이터 삭제" 기능을 사용하여 전체 데이터를 삭제할 수 있습니다.</li>
+    <li>앱을 기기에서 삭제(제거)하면 저장된 모든 데이터가 함께 삭제됩니다.</li>
+    <li>데이터 삭제 전 백업을 권장합니다.</li>
+</ul>
+
+<h2>7. 아동 개인정보 보호</h2>
+<p>간편장부 앱은 만 13세 미만의 아동으로부터 개인정보를 수집하지 않습니다. 본 앱은 사업용 장부 앱으로서 성인 사용자를 대상으로 합니다.</p>
+
+<h2>8. 개인정보 처리방침 변경</h2>
+<p>본 방침이 변경될 경우 앱 업데이트를 통해 안내드립니다. 중요한 변경사항이 있을 경우 앱 내 공지로 알려드립니다.</p>
+
+<h2>9. 문의처</h2>
+<p>개인정보 처리방침에 관한 문의사항이 있으시면 아래로 연락해 주세요.</p>
+<ul>
+    <li><strong>개발사:</strong> DK SYSTEM (디케이 시스템)</li>
+    <li><strong>이메일:</strong> <a href="mailto:info@dksystem.co.kr">info@dksystem.co.kr</a></li>
+</ul>
+
+<div class="footer">
+    <p>최종 업데이트: 2026년 3월 26일</p>
+    <p>&copy; 2026 DK SYSTEM. All rights reserved.</p>
+</div>
+
+</body>
+</html>
